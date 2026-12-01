@@ -1,0 +1,123 @@
+{
+    "vehicle_capacity": 25,
+    "parcels": [
+        {
+            "parcel_id": "P101",
+            "priority_tier": 1,
+            "deadline_hours": 4,
+            "weight": 8,
+            "value": 95,
+            "destination_id": 2
+        },
+        {
+            "parcel_id": "P102",
+            "priority_tier": 2,
+            "deadline_hours": 12,
+            "weight": 6,
+            "value": 60,
+            "destination_id": 1
+        },
+        {
+            "parcel_id": "P103",
+            "priority_tier": 1,
+            "deadline_hours": 2,
+            "weight": 7,
+            "value": 90,
+            "destination_id": 4
+        },
+        {
+            "parcel_id": "P104",
+            "priority_tier": 3,
+            "deadline_hours": 24,
+            "weight": 9,
+            "value": 45,
+            "destination_id": 3
+        },
+        {
+            "parcel_id": "P105",
+            "priority_tier": 1,
+            "deadline_hours": 6,
+            "weight": 5,
+            "value": 80,
+            "destination_id": 5
+        },
+        {
+            "parcel_id": "P106",
+            "priority_tier": 2,
+            "deadline_hours": 18,
+            "weight": 10,
+            "value": 70,
+            "destination_id": 2
+        }
+    ],
+    "road_graph": {
+        "0": [
+            [
+                1,
+                4.5
+            ],
+            [
+                3,
+                6.0
+            ]
+        ],
+        "1": [
+            [
+                0,
+                4.5
+            ],
+            [
+                2,
+                3.2
+            ],
+            [
+                5,
+                2.8
+            ]
+        ],
+        "2": [
+            [
+                1,
+                3.2
+            ],
+            [
+                5,
+                2.1
+            ],
+            [
+                4,
+                4.0
+            ]
+        ],
+        "3": [
+            [
+                0,
+                6.0
+            ],
+            [
+                4,
+                5.5
+            ]
+        ],
+        "4": [
+            [
+                3,
+                5.5
+            ],
+            [
+                2,
+                4.0
+            ]
+        ],
+        "5": [
+            [
+                1,
+                2.8
+            ],
+            [
+                2,
+                2.1
+            ]
+        ]
+    }
+}
